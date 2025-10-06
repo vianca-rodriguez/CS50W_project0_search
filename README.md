@@ -42,7 +42,7 @@ The site consists of three main pages:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/cs50w-project0-search.git
+   git clone https://github.com/vianca-rodriguez/CS50W-project0-search.git
 
 
 
