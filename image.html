@@ -1,0 +1,29 @@
+<!-- On the Google Image Search page, the user should be able to type in a query, 
+click a search button, and be taken to the Google Image search results for that page. -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Image Search</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav class="nav-links">
+            <a href="index.html"> Google Search</a>
+        </nav>
+
+        <div>
+            <h1>Google</h1>
+        </div>
+
+
+        <form action="https://google.com/search">
+            <input id="search" type="text" name="q">
+            <div class="buttons">
+                <input type="hidden" name="tbm" value="isch">
+                <input class="button" type="submit" value="Image Search">
+            </div>
+        </form>
+    </body>
+</html>
